@@ -13,11 +13,11 @@ The wider Black Candle footprint on GitHub spans three organizations:
 
 | | |
 |---|---|
-| **Repositories** | 76 across 3 organizations |
-| **Total commits** | 15,878 |
-| **Lines of code** | 1,373,154 |
-| **Pull requests** | 56 open · 994 merged |
-| **Open issues** | 358 |
+| **Repositories** | 77 across 3 organizations |
+| **Total commits** | 15,889 |
+| **Lines of code** | 1,376,542 |
+| **Pull requests** | 57 open · 1,004 merged |
+| **Open issues** | 355 |
 | **Stars** | 23 |
 
 ### Per organization
@@ -25,23 +25,23 @@ The wider Black Candle footprint on GitHub spans three organizations:
 | Organization | Repos | Commits | PRs open | PRs merged |
 |---|---|---|---|---|
 | [black-candle-technologies](https://github.com/black-candle-technologies) | 20 | 1,572 | 18 | 311 |
-| [blackcandlelabs](https://github.com/blackcandlelabs) | 53 | 14,303 | 38 | 683 |
+| [blackcandlelabs](https://github.com/blackcandlelabs) | 54 | 14,314 | 39 | 693 |
 | [Black-Candle-Administration](https://github.com/Black-Candle-Administration) | 3 | 3 | 0 | 0 |
 
 ### Top languages (lines of code)
 
 | Language | Lines |
 |---|---|
-| TypeScript | 371,000 |
-| Go | 298,582 |
+| TypeScript | 371,002 |
+| Go | 301,685 |
 | JSON | 202,224 |
 | Rust | 199,143 |
 | TSX | 126,624 |
 | Dart | 37,430 |
 | YAML | 29,814 |
-| Python | 19,138 |
+| Python | 19,282 |
 
-<sub>Updated automatically every 6 hours by the update-stats workflow in this repository. Last update: Nov 28, 2026, 2:25 PM CT. Commits are counted on each repository's default branch. Lines of code are counted with tokei across non-fork repositories (71 of 76 repositories counted; forks carry upstream history and code, so they are excluded from commit and line counts). Repositories with names starting with DELETE-ME are excluded everywhere.</sub>
+<sub>Updated automatically every 6 hours by the update-stats workflow in this repository. Last update: Nov 29, 2026, 1:47 AM CT. Commits are counted on each repository's default branch. Lines of code are counted with tokei across non-fork repositories (71 of 77 repositories counted; forks carry upstream history and code, so they are excluded from commit and line counts). Repositories with names starting with DELETE-ME are excluded everywhere.</sub>
 <!-- BCT-STATS:END -->
 
 ## What we are working on
