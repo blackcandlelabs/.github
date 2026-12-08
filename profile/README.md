@@ -13,9 +13,9 @@ The wider Black Candle footprint on GitHub spans three organizations:
 
 | | |
 |---|---|
-| **Repositories** | 77 across 3 organizations |
-| **Total commits** | 15,923 |
-| **Lines of code** | 1,206,993 |
+| **Repositories** | 78 across 3 organizations |
+| **Total commits** | 15,931 |
+| **Lines of code** | 1,215,139 |
 | **Pull requests** | 48 open · 1,029 merged |
 | **Open issues** | 314 |
 | **Stars** | 24 |
@@ -25,23 +25,23 @@ The wider Black Candle footprint on GitHub spans three organizations:
 | Organization | Repos | Commits | PRs open | PRs merged |
 |---|---|---|---|---|
 | [black-candle-technologies](https://github.com/black-candle-technologies) | 20 | 1,572 | 7 | 311 |
-| [blackcandlelabs](https://github.com/blackcandlelabs) | 54 | 14,348 | 41 | 718 |
+| [blackcandlelabs](https://github.com/blackcandlelabs) | 55 | 14,356 | 41 | 718 |
 | [Black-Candle-Administration](https://github.com/Black-Candle-Administration) | 3 | 3 | 0 | 0 |
 
 ### Top languages (lines of code)
 
 | Language | Lines |
 |---|---|
-| TypeScript | 365,531 |
+| TypeScript | 366,140 |
 | Rust | 199,143 |
-| JSON | 188,441 |
+| JSON | 193,560 |
 | Go | 173,530 |
 | TSX | 126,624 |
 | Dart | 37,430 |
-| YAML | 29,533 |
+| YAML | 29,678 |
 | GDScript | 17,886 |
 
-<sub>Updated automatically every 6 hours by the update-stats workflow in this repository. Last update: Dec 7, 2026, 2:42 AM CT. Commits are counted on each repository's default branch. Lines of code are counted with tokei across non-fork repositories (71 of 77 repositories counted; forks carry upstream history and code, so they are excluded from commit and line counts). Repositories with names starting with DELETE-ME are excluded everywhere.</sub>
+<sub>Updated automatically every 6 hours by the update-stats workflow in this repository. Last update: Dec 7, 2026, 8:25 PM CT. Commits are counted on each repository's default branch. Lines of code are counted with tokei across non-fork repositories (72 of 78 repositories counted; forks carry upstream history and code, so they are excluded from commit and line counts). Repositories with names starting with DELETE-ME are excluded everywhere.</sub>
 <!-- BCT-STATS:END -->
 
 ## What we are working on
