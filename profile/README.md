@@ -14,7 +14,7 @@ The wider Black Candle footprint on GitHub spans three organizations:
 | | |
 |---|---|
 | **Repositories** | 78 across 3 organizations |
-| **Total commits** | 15,933 |
+| **Total commits** | 15,934 |
 | **Lines of code** | 1,215,139 |
 | **Pull requests** | 48 open · 1,029 merged |
 | **Open issues** | 314 |
@@ -25,7 +25,7 @@ The wider Black Candle footprint on GitHub spans three organizations:
 | Organization | Repos | Commits | PRs open | PRs merged |
 |---|---|---|---|---|
 | [black-candle-technologies](https://github.com/black-candle-technologies) | 20 | 1,572 | 7 | 311 |
-| [blackcandlelabs](https://github.com/blackcandlelabs) | 55 | 14,358 | 41 | 718 |
+| [blackcandlelabs](https://github.com/blackcandlelabs) | 55 | 14,359 | 41 | 718 |
 | [Black-Candle-Administration](https://github.com/Black-Candle-Administration) | 3 | 3 | 0 | 0 |
 
 ### Top languages (lines of code)
@@ -41,7 +41,7 @@ The wider Black Candle footprint on GitHub spans three organizations:
 | YAML | 29,678 |
 | GDScript | 17,886 |
 
-<sub>Updated automatically every 6 hours by the update-stats workflow in this repository. Last update: Dec 9, 2026, 5:47 AM CT. Commits are counted on each repository's default branch. Lines of code are counted with tokei across non-fork repositories (72 of 78 repositories counted; forks carry upstream history and code, so they are excluded from commit and line counts). Repositories with names starting with DELETE-ME are excluded everywhere.</sub>
+<sub>Updated automatically every 6 hours by the update-stats workflow in this repository. Last update: Dec 9, 2026, 9:26 PM CT. Commits are counted on each repository's default branch. Lines of code are counted with tokei across non-fork repositories (72 of 78 repositories counted; forks carry upstream history and code, so they are excluded from commit and line counts). Repositories with names starting with DELETE-ME are excluded everywhere.</sub>
 <!-- BCT-STATS:END -->
 
 ## What we are working on
